@@ -1,0 +1,1 @@
+Upload all files to an HTTPS static host. Open index.html in Safari on iPhone, tap Share, Add to Home Screen, and Add. This is a progressive web app, not a native App Store binary. Export a backup from the previous tracker and restore it if storage does not transfer. Online book search requires internet. Offline shell is cached after a successful online visit.
