@@ -1,1 +1,2 @@
-Upload all files to an HTTPS static host. Open index.html in Safari on iPhone, tap Share, Add to Home Screen, and Add. This is a progressive web app, not a native App Store binary. Export a backup from the previous tracker and restore it if storage does not transfer. Online book search requires internet. Offline shell is cached after a successful online visit.
+Reading Tracker V7.0
+Upload all application files to the existing GitHub Pages repository root. Export a backup before updating. Existing reading2027-v1 storage key retained. Eight themes, back-to-top and clear search after successful import.
